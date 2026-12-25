@@ -32,7 +32,7 @@ Hago software que negocios reales usan todos los días: sistemas de caja con fac
 
 | Proyecto | Qué hace | Stack |
 |:--|:--|:--|
-| [**api-sunat**](https://github.com/Duenss/api-sunat) | API REST self-hosted para emitir comprobantes electrónicos a SUNAT sin APIs de pago: factura, boleta, notas de crédito y débito, guías de remisión, resumen diario y bajas. Firma, CDR, PDF, cola asíncrona, webhooks y consulta RUC. | Python · FastAPI · lxml · SQLite |
+| [**api-sunat**](https://github.com/Duenss/api-sunat) | API REST self-hosted para emitir comprobantes electrónicos a SUNAT sin APIs de pago: factura, boleta, notas de crédito y débito, guías de remisión, resumen diario y bajas. Firma, CDR, PDF, cola asíncrona, webhooks y consulta RUC. | Python, FastAPI, lxml, SQLite |
 | [**SysBlackBot**](https://github.com/Duenss/SysBlackBot) | Bot de Telegram para Blackboard SENATI. | Python |
 | [**clothers**](https://github.com/Duenss/clothers) | Archivo de ítems de Free Fire: 34,210 ítems con IDs, íconos, tipos, rareza y descripciones. | Dataset |
 
@@ -44,14 +44,14 @@ Hago software que negocios reales usan todos los días: sistemas de caja con fac
 
 | Proyecto | Qué hace | Stack |
 |:--|:--|:--|
-| **Sistema para una pollería** | POS propio con facturación electrónica SUNAT, inventario y compras. | Python · PostgreSQL · SQLite · Railway · Vercel |
-| **Jerlbot** | CRM de WhatsApp con IA de JerlCore. | Next.js · React · Tailwind · Supabase |
-| **CRM Perfumería Fina Perú** | CRM de WhatsApp con panel, más un catálogo web de ~200 fragancias con checkout por WhatsApp. | JavaScript · PostgreSQL · Cloudflare · Railway |
-| **FinPeruAI** | App Android de finanzas que lee las notificaciones de Yape, BCP, Interbank/Plin, BBVA y Scotiabank y las convierte en gastos e ingresos clasificados, con OCR en el dispositivo. | Kotlin · Jetpack Compose · ML Kit · SQLite |
-| **Jarvis** | Asistente personal de voz: app Android y servidor en Cloudflare. | Kotlin · Cloudflare |
-| **CiberControl** | Sistema para cabinas de internet: cliente kiosko nativo para Windows, servidor y panel administrativo. | C++17 · Win32 · Node.js · WebSockets |
-| **Rodriguez LawnCare** | Web y panel de 10 módulos para un negocio de jardinería en Texas: citas, cotizaciones, reseñas y contenido. | React · TypeScript · Firebase · Tailwind |
-| **Publicador directo** | Panel local que publica Shorts en YouTube y TikTok con las sesiones del navegador. | Node.js · JavaScript |
+| **Sistema para una pollería** | POS propio con facturación electrónica SUNAT, inventario y compras. | Python, PostgreSQL, SQLite, Railway, Vercel |
+| **Jerlbot** | CRM de WhatsApp con IA de JerlCore. | Next.js, React, Tailwind, Supabase |
+| **CRM Perfumería Fina Perú** | CRM de WhatsApp con panel, más un catálogo web de ~200 fragancias con checkout por WhatsApp. | JavaScript, PostgreSQL, Cloudflare, Railway |
+| **FinPeruAI** | App Android de finanzas que lee las notificaciones de Yape, BCP, Interbank/Plin, BBVA y Scotiabank y las convierte en gastos e ingresos clasificados, con OCR en el dispositivo. | Kotlin, Jetpack Compose, ML Kit, SQLite |
+| **Jarvis** | Asistente personal de voz: app Android y servidor en Cloudflare. | Kotlin, Cloudflare |
+| **CiberControl** | Sistema para cabinas de internet: cliente kiosko nativo para Windows, servidor y panel administrativo. | C++17, Win32, Node.js, WebSockets |
+| **Rodriguez LawnCare** | Web y panel de 10 módulos para un negocio de jardinería en Texas: citas, cotizaciones, reseñas y contenido. | React, TypeScript, Firebase, Tailwind |
+| **Publicador directo** | Panel local que publica Shorts en YouTube y TikTok con las sesiones del navegador. | Node.js, JavaScript |
 
 ---
 
